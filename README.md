@@ -6,7 +6,7 @@
 </a>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,react,nextjs,remix,tailwind,vite,nodejs,aws,docker,redis,vercel,linux&theme=dark&perline=12">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Creact%2Cnextjs%2Cremix%2Ctailwind%2Cvite%2Cnodejs%2Caws%2Cdocker%2Credis%2Cvercel%2Clinux&theme=dark&perline=12">
   <img alt="TypeScript, React, Next.js, React Router, Tailwind, Vite, Node.js, AWS, Docker, Redis, Vercel, Linux" src="https://skillicons.dev/icons?i=ts,react,nextjs,remix,tailwind,vite,nodejs,aws,docker,redis,vercel,linux&theme=light&perline=12">
 </picture>
 
