@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="302" viewBox="0 0 840 302" role="img" aria-label="Paul van Dyk: software engineer in France, building web platforms in TypeScript">
+<style>text{font:15px ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace} .c{animation:b 1.1s steps(1) infinite} @keyframes b{50%{opacity:0}}</style>
+<rect x=".5" y=".5" width="839" height="301" rx="12" fill="#0d1117" stroke="#30363d"/>
+<path d="M.5 36V12.5a12 12 0 0 1 12-12h815a12 12 0 0 1 12 12V36z" fill="#161b22"/>
+<line x1="0" y1="36" x2="840" y2="36" stroke="#30363d"/>
+<circle cx="22" cy="18" r="6" fill="#ff5f57"/><circle cx="42" cy="18" r="6" fill="#febc2e"/><circle cx="62" cy="18" r="6" fill="#28c840"/>
+<text x="420" y="23" text-anchor="middle" style="font:12px ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" fill="#8b949e">paul-vd — agent session</text>
+<text x="28" y="64" xml:space="preserve"><tspan fill="#8b949e">~/paul </tspan><tspan fill="#7ee787">$ </tspan><tspan fill="#e6edf3">claude &quot;introduce yourself, briefly&quot;</tspan></text>
+<text x="28" y="88" xml:space="preserve"></text>
+<text x="28" y="112" xml:space="preserve"><tspan fill="#d2a8ff">⏺ </tspan><tspan fill="#e6edf3">Paul van Dyk</tspan><tspan fill="#8b949e"> · Software engineer · France</tspan></text>
+<text x="28" y="136" xml:space="preserve"><tspan fill="#8b949e">  ⎿ </tspan><tspan fill="#e6edf3">Builds web platforms in TypeScript, currently at </tspan><tspan fill="#ffa657">Kenai</tspan></text>
+<text x="28" y="160" xml:space="preserve"><tspan fill="#8b949e">  ⎿ </tspan><tspan fill="#e6edf3">Full stack: React and Next.js up front, Node and AWS behind</tspan></text>
+<text x="28" y="184" xml:space="preserve"><tspan fill="#8b949e">  ⎿ </tspan><tspan fill="#e6edf3">Builds the tooling too: </tspan><tspan fill="#79c0ff">CI · monorepos · agent workflows</tspan></text>
+<text x="28" y="208" xml:space="preserve"><tspan fill="#8b949e">  ⎿ </tspan><tspan fill="#e6edf3">4,006 contributions in the past year · 2,319 PRs · on GitHub since 2018</tspan></text>
+<text x="28" y="232" xml:space="preserve"></text>
+<text x="28" y="256" xml:space="preserve"><tspan fill="#7ee787">⏺ </tspan><tspan fill="#e6edf3">Done. </tspan><tspan fill="#8b949e">Smallest diff that works.</tspan></text>
+<text x="28" y="280" xml:space="preserve"><tspan fill="#8b949e">~/paul </tspan><tspan fill="#7ee787">$ </tspan><tspan fill="#e6edf3" class="c">▍</tspan></text>
+</svg>

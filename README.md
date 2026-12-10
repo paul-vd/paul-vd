@@ -1,7 +1,7 @@
 <a href="https://vandyk.fr">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://profile.vandyk.fr/api/terminal?theme=dark">
-    <img alt="Paul van Dyk: software engineer in France, building web platforms in TypeScript" src="https://profile.vandyk.fr/api/terminal?theme=light">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/paul-vd/paul-vd/main/terminal-dark.svg">
+    <img alt="Paul van Dyk: software engineer in France, building web platforms in TypeScript" src="https://raw.githubusercontent.com/paul-vd/paul-vd/main/terminal-light.svg">
   </picture>
 </a>
 
