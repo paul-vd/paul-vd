@@ -8,7 +8,6 @@ const QUERY = `
   query ($login: String!) {
     user(login: $login) {
       createdAt
-      pullRequests { totalCount }
       contributionsCollection { contributionCalendar { totalContributions } }
     }
   }
@@ -39,7 +38,6 @@ const fetchStats = async () => {
   return {
     since: new Date(u.createdAt).getUTCFullYear(),
     contributions: u.contributionsCollection.contributionCalendar.totalContributions,
-    prs: u.pullRequests.totalCount,
   };
 };
 
@@ -52,8 +50,10 @@ const renderTerminal = (stats, t) => {
     [["  ⎿ ", t.mute], ["Builds web platforms in TypeScript, currently at ", t.fg], ["Kenai", t.orange]],
     [["  ⎿ ", t.mute], ["Full stack: React and Next.js up front, Node and AWS behind", t.fg]],
     [["  ⎿ ", t.mute], ["Builds the tooling too: ", t.fg], ["CI · monorepos · agent workflows", t.blue]],
+    // "2,300+ PRs" is a hand-set floor (2,319 on 2026-12-10, private repos included).
+    // A live total needs a token that can read every work repo.
     ...(stats
-      ? [[["  ⎿ ", t.mute], [`${fmt(stats.contributions)} contributions in the past year · ${fmt(stats.prs)} PRs · on GitHub since ${stats.since}`, t.fg]]]
+      ? [[["  ⎿ ", t.mute], [`${fmt(stats.contributions)} contributions in the past year · 2,300+ PRs · on GitHub since ${stats.since}`, t.fg]]]
       : []),
     [],
     [["⏺ ", t.green], ["Done. ", t.fg], ["Smallest diff that works.", t.mute]],
